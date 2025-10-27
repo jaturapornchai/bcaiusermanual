@@ -2,14 +2,17 @@
 
 <div align="center">
 
-![SML AI Cloud](https://img.shields.io/badge/SML%20AI%20Cloud-v2.0.0-blue?style=for-the-badge)
-![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?style=for-the-badge&logo=flutter)
-![License](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)
+![SML AI Cloud](https://img.shields.io/badge/SML%20AI%20Cloud-v2.0.0-6a1b9a?style=for-the-badge&labelColor=1565c0)
+![Flutter](https://img.shields.io/badge/Flutter-3.x-00838f?style=for-the-badge&logo=flutter&logoColor=white)
+![License](https://img.shields.io/badge/License-Proprietary-455a64?style=for-the-badge)
+
+![Screens](https://img.shields.io/badge/Screens-88+-1565c0?style=for-the-badge&labelColor=283593)
+![BLoCs](https://img.shields.io/badge/BLoCs-87-00838f?style=for-the-badge&labelColor=00695c)
+![Languages](https://img.shields.io/badge/Languages-6-6a1b9a?style=for-the-badge&labelColor=4a148c)
 
 **เวอร์ชัน:** 2.0.0
 **วันที่อัพเดทล่าสุด:** 26 ตุลาคม 2025
 **ระบบ:** SML AI Cloud ERP/POS System
-**จำนวนหน้าจอ:** 88+ หน้าจอ
 
 [🚀 เริ่มต้นใช้งาน](#-เริ่มต้นใช้งาน) • [📖 คู่มือทั้งหมด](#-สารบัญคู่มือ) • [❓ FAQ](appendix/faq.md) • [🐛 Troubleshooting](appendix/troubleshooting.md)
 
@@ -27,14 +30,47 @@
 
 ### ✨ คุณสมบัติหลัก
 
-| ระบบ | คุณสมบัติ | จำนวนหน้าจอ |
-|------|----------|------------|
-| 🛒 **Cart System** | ค้นหาและเลือกสินค้าด้วย AI Search | 3 |
-| 📦 **Product Management** | จัดการสินค้า บาร์โค้ด BOM | 15+ |
-| 💰 **Transaction** | ซื้อ/ขาย/สต็อก/การเงิน 14 ประเภท | 25+ |
-| 📊 **Reports** | รายงาน Real-time ด้วย ClickHouse | 20+ |
-| ⚙️ **Configuration** | ตั้งค่าระบบครบวงจร | 25+ |
-| 👥 **Customer Management** | จัดการลูกค้า/ผู้จำหน่าย | 4 |
+<table>
+<thead>
+<tr>
+<th align="center">ระบบ</th>
+<th>คุณสมบัติ</th>
+<th align="center">จำนวนหน้าจอ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">🛒<br><strong>Cart System</strong></td>
+<td>ค้นหาและเลือกสินค้าด้วย AI Search</td>
+<td align="center"><strong>3</strong></td>
+</tr>
+<tr>
+<td align="center">📦<br><strong>Product Management</strong></td>
+<td>จัดการสินค้า บาร์โค้ด BOM</td>
+<td align="center"><strong>15+</strong></td>
+</tr>
+<tr>
+<td align="center">💰<br><strong>Transaction</strong></td>
+<td>ซื้อ/ขาย/สต็อก/การเงิน 14 ประเภท</td>
+<td align="center"><strong>25+</strong></td>
+</tr>
+<tr>
+<td align="center">📊<br><strong>Reports</strong></td>
+<td>รายงาน Real-time ด้วย ClickHouse</td>
+<td align="center"><strong>20+</strong></td>
+</tr>
+<tr>
+<td align="center">⚙️<br><strong>Configuration</strong></td>
+<td>ตั้งค่าระบบครบวงจร</td>
+<td align="center"><strong>25+</strong></td>
+</tr>
+<tr>
+<td align="center">👥<br><strong>Customer Management</strong></td>
+<td>จัดการลูกค้า/ผู้จำหน่าย</td>
+<td align="center"><strong>4</strong></td>
+</tr>
+</tbody>
+</table>
 
 ### 🏗️ สถาปัตยกรรมระบบ
 
@@ -297,13 +333,42 @@ Backend & Database:
 
 ### ฮาร์ดแวร์ขั้นต่ำ
 
-| Component | Minimum | Recommended |
-|-----------|---------|-------------|
-| **CPU** | Dual-Core 2.0 GHz | Quad-Core 3.0 GHz+ |
-| **RAM** | 4 GB | 8 GB+ |
-| **Storage** | 2 GB available | 5 GB+ SSD |
-| **Display** | 1366x768 | 1920x1080+ |
-| **Internet** | 2 Mbps | 10 Mbps+ |
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th align="center">Minimum</th>
+<th align="center">Recommended</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🖥️ <strong>CPU</strong></td>
+<td align="center">Dual-Core 2.0 GHz</td>
+<td align="center">Quad-Core 3.0 GHz+</td>
+</tr>
+<tr>
+<td>💾 <strong>RAM</strong></td>
+<td align="center">4 GB</td>
+<td align="center">8 GB+</td>
+</tr>
+<tr>
+<td>💿 <strong>Storage</strong></td>
+<td align="center">2 GB available</td>
+<td align="center">5 GB+ SSD</td>
+</tr>
+<tr>
+<td>🖥️ <strong>Display</strong></td>
+<td align="center">1366x768</td>
+<td align="center">1920x1080+</td>
+</tr>
+<tr>
+<td>🌐 <strong>Internet</strong></td>
+<td align="center">2 Mbps</td>
+<td align="center">10 Mbps+</td>
+</tr>
+</tbody>
+</table>
 
 ### ซอฟต์แวร์
 
